@@ -2,7 +2,7 @@ name: Gunluk veri toplama
 
 on:
   schedule:
-    - cron: "30 19 * * *"   # her gün 19:30 UTC = 22:30 Türkiye
+  - cron: "15 18 * * *"   # her gün 18:15 UTC = 21:15 Türkiye
   workflow_dispatch:         # elle çalıştırma düğmesi
 
 permissions:
